@@ -5,7 +5,7 @@ go 1.26.12
 require (
 	github.com/gofrs/uuid v4.4.0+incompatible
 	github.com/stretchr/testify v1.12.1
-	github.com/vatesfr/xenorchestra-go-sdk v1.22.0
+	github.com/vatesfr/xenorchestra-go-sdk v1.24.0
 	go.uber.org/mock v0.6.0
 	gopkg.in/yaml.v3 v3.0.1
 	k8s.io/api v0.37.3
