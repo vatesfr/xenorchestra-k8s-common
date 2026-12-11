@@ -44,6 +44,20 @@ func (m *MockLibrary) EXPECT() *MockLibraryMockRecorder {
 	return m.recorder
 }
 
+// Close mocks base method.
+func (m *MockLibrary) Close() error {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "Close")
+	ret0, _ := ret[0].(error)
+	return ret0
+}
+
+// Close indicates an expected call of Close.
+func (mr *MockLibraryMockRecorder) Close() *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Close", reflect.TypeOf((*MockLibrary)(nil).Close))
+}
+
 // Host mocks base method.
 func (m *MockLibrary) Host() library.Host {
 	m.ctrl.T.Helper()
@@ -70,6 +84,21 @@ func (m *MockLibrary) Network() library.Network {
 func (mr *MockLibraryMockRecorder) Network() *gomock.Call {
 	mr.mock.ctrl.T.Helper()
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Network", reflect.TypeOf((*MockLibrary)(nil).Network))
+}
+
+// NewV1Client mocks base method.
+func (m *MockLibrary) NewV1Client() (client.XOClient, error) {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "NewV1Client")
+	ret0, _ := ret[0].(client.XOClient)
+	ret1, _ := ret[1].(error)
+	return ret0, ret1
+}
+
+// NewV1Client indicates an expected call of NewV1Client.
+func (mr *MockLibraryMockRecorder) NewV1Client() *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "NewV1Client", reflect.TypeOf((*MockLibrary)(nil).NewV1Client))
 }
 
 // PBD mocks base method.
@@ -114,6 +143,21 @@ func (mr *MockLibraryMockRecorder) SR() *gomock.Call {
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SR", reflect.TypeOf((*MockLibrary)(nil).SR))
 }
 
+// SharedV1Client mocks base method.
+func (m *MockLibrary) SharedV1Client() (client.XOClient, error) {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "SharedV1Client")
+	ret0, _ := ret[0].(client.XOClient)
+	ret1, _ := ret[1].(error)
+	return ret0, ret1
+}
+
+// SharedV1Client indicates an expected call of SharedV1Client.
+func (mr *MockLibraryMockRecorder) SharedV1Client() *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "SharedV1Client", reflect.TypeOf((*MockLibrary)(nil).SharedV1Client))
+}
+
 // Task mocks base method.
 func (m *MockLibrary) Task() library.Task {
 	m.ctrl.T.Helper()
@@ -140,6 +184,20 @@ func (m *MockLibrary) Template() library.Template {
 func (mr *MockLibraryMockRecorder) Template() *gomock.Call {
 	mr.mock.ctrl.T.Helper()
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Template", reflect.TypeOf((*MockLibrary)(nil).Template))
+}
+
+// User mocks base method.
+func (m *MockLibrary) User() library.User {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "User")
+	ret0, _ := ret[0].(library.User)
+	return ret0
+}
+
+// User indicates an expected call of User.
+func (mr *MockLibraryMockRecorder) User() *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "User", reflect.TypeOf((*MockLibrary)(nil).User))
 }
 
 // V1Client mocks base method.
